@@ -1,4 +1,3 @@
-## Use the BHoM Sockets
 
 * Sockets are used to communicate with Unreal projects during runtime, the functionality for this is currently built in the toolkit.
 

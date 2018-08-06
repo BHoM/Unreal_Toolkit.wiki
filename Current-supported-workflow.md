@@ -3,7 +3,7 @@ The visualisation tool for virtual reality in Unreal are for the moment limited 
 ## Setup
  - Make sure that you have installed Unreal Engine ([Set up Unreal Engine](https://github.com/BuroHappoldEngineering/Unreal_Toolkit/wiki/unreal-engine))
 
- - Build all the BHoM dlls the CSV_Toolkit and then finally the Unreal_Toolkit. This tutorial will assume that you're working out of Grasshopper. If that's the case the you need to make sure you have the Grasshopper_Toolkit running too. 
+ - Build all the BHoM dlls the [CSV_Toolkit](https://github.com/BuroHappoldEngineering/CSV_Toolkit) and then finally the Unreal_Toolkit. This tutorial will assume that you're working out of Grasshopper. If that's the case the you need to make sure you have the Grasshopper_Toolkit running too. 
 
 
 ## Data to Unreal

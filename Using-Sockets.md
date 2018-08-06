@@ -1,7 +1,7 @@
 ## Use the BHoM Sockets
-### Requirements
 
-* To use the BHoM Sockets in Unreal the [Socket_Engine](https://github.com/BuroHappoldEngineering/BHoM_Engine/tree/master/Socket_Engine) which is part of the BHoM_Engine must be compiled.
+* Sockets are used to communicate with Unreal projects during runtime, the functionality for this is currently built in the toolkit.
+
 ### Instructions to set up custom Unreal Project
 * Launch the Unreal Engine and create a new project. Place an empty actor on the viewport and hit the blue "Edit Blueprint" button on the right hand side.
 

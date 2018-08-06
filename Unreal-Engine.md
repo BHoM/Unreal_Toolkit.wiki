@@ -1,5 +1,5 @@
 ## Set up Unreal Engine
-1. [Download](https://www.unrealengine.com/) and install Epic Games Launcher.
+1. [Download](https://www.unrealengine.com/) and install the Epic Games Launcher.
 
 
 2. Sign in to the launcher and install Unreal Engine (current plugin only works for 4.13).

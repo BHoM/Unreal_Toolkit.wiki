@@ -1,5 +1,5 @@
 ## Set up Unreal Engine
-1. [Download](https://www.epicgames.com/unrealtournament/download) and Install Epic Games Launcher and sign into program.
+1. [Download](https://www.unrealengine.com/) and Install Epic Games Launcher and sign into program.
 
 
 2. In the launcher, install Unreal Engine (current plugin only works for 4.13).

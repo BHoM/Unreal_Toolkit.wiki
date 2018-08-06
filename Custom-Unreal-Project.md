@@ -1,7 +1,7 @@
 
-* Sockets are used to communicate with Unreal projects during runtime, the functionality for this is currently built in the toolkit.
+* Sockets are used to communicate with Unreal projects during run time. The type of BHoMObjects that are currently supported is very limited. You have to understand the Toolkit and write some code to make this work for a new type of project. 
 
-### Instructions to set up custom Unreal Project
+### Instructions to set up custom Unreal project with sockets
 * Launch the Unreal Engine and create a new project. Place an empty actor on the viewport and hit the blue "Edit Blueprint" button on the right hand side.
 
 ![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Unreal%20Wiki/Unreal%20Place%20Actor.PNG)

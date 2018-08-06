@@ -7,7 +7,7 @@ The visualisation tool for virtual reality in Unreal are for the moment limited 
 
  - The BHoM Unreal Project is in a zip file under Unreal_Toolkit\Eel\4.13, move it out, unzip it and open the uproject file with Unreal Engine 4.13. 
 
- - Now set up the connection in Grasshopper by dragging out a push node and a Unreal adapter node to the Canvas. You also have to create an Unreal Project BHoMObject in Grasshopper and specify all the relevant parameters. (This is the only type of object that is currently supported by the Unreal adapter.)
+ - Now either open one of the example files on SharePoint or set up the connection in Grasshopper by dragging out a push node and a Unreal adapter node to the Canvas. You also have to create an Unreal Project BHoMObject in Grasshopper and specify all the relevant parameters. (This is the only type of object that is currently supported by the Unreal adapter.)
 
  - 
 

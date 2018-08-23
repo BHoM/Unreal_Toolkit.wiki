@@ -1,4 +1,4 @@
-The visualisation tool for virtual reality in Unreal are for the moment limited to CFD results (The C# objects for this are situated in the CSV_Toolkit).
+The visualisation tool for virtual reality in Unreal are for the moment limited to Nodes, Splines and Meshes.
 
 ## Setup
  - Make sure that you have installed Unreal Engine ([Set up Unreal Engine](https://github.com/BuroHappoldEngineering/Unreal_Toolkit/wiki/unreal-engine))

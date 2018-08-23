@@ -7,7 +7,7 @@
 ![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Unreal%20Wiki/Unreal%20Place%20Actor.PNG)
 
 
-* A Blueprint screen will pop up. Now place the following components on the event graph. Make sure to create BHoM Socket variable and the port input must be larger than 8000.
+* A Blueprint screen will pop up. Now place the following components on the event graph. Make sure to create BHoM Socket variable and the port input must be larger than 8000 and equal to the port you have set in the UnrealAdapter in for example Grasshopper.
 
 ![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Unreal%20Wiki/Spawn%20Actor%20BHoM%20Socket.PNG)
 

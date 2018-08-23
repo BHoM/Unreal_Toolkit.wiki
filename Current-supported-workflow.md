@@ -9,8 +9,6 @@ The visualisation tool for virtual reality in Unreal are for the moment limited 
 
  - Now either open one of the example files on SharePoint or set up the connection in Grasshopper by dragging out a push node and a Unreal adapter node to the Canvas. You also have to create an Unreal Project BHoMObject in Grasshopper and specify all the relevant parameters. (This is the only type of object that is currently supported by the Unreal adapter.)
 
- - 
-
 
 ## Data to Unreal
  - An Unreal Project BHoMobject have been set up to hold all the data that is required to visualise a project in the enclosed Unreal Project. 

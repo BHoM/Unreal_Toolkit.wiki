@@ -11,7 +11,7 @@ The visualisation tool for virtual reality in Unreal are for the moment limited 
 
 ![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Unreal%20Wiki/Unreal_Adapter_Push_Grasshopper.PNG)
 
- - Then open the Unreal Project in the Unreal Engine, import the geometry that you want for your project. Recommend to use the .obj format if exporting from Rhino. Set the material of the geometry in Unreal to the M_BaseMaterial and place an instance of the geometry in the world centred on the Viewing table (Set location to (0,0,110). If you now name the Geometry Actor in Unreal the same name as the project in Grasshopper it will automatically follow your movement and scale. 
+ - Then open the Unreal Project in the Unreal Engine, import the geometry that you want for your project. Recommend to use the .obj format if exporting from Rhino. Set the material of the geometry in Unreal to the M_BaseMaterial and place an instance of the geometry in the world centred on the Viewing table (Set location to (0,0,110). If you now name the Geometry Actor in Unreal the same name as the project in Grasshopper it will automatically follow your rotation and scaling. 
 
  - Now start playing in Unreal and you can send the information over from Grasshopper by activating the push component. The Project will automatically be put in to a save in Unreal. 
 

@@ -3,13 +3,13 @@ Remember that you will need admin rights to perform these steps. Recommended to 
 1. [Download](https://www.unrealengine.com/) and install the Epic Games Launcher.
 
 
-2. Sign in to the launcher and install Unreal Engine (current plugin only works for 4.13).
+2. Sign in to the launcher and install Unreal Engine.
 
    ![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Unreal%20Wiki/Install%20Unreal.PNG)
 
 
-3. Now copy the content in the plugin Zip folder from your Unreal Toolkit Github folder (Unreal_Toolkit\Eel\4.13\Plugin) to
+3. Open the .uProject file in the Unreal_Plugin folder (This is the plugin project, which will build the plugin. Plugin must be built in Unreal, not VS.)
 
-   C:\Program Files\Epic Games\UE_4.13\Engine\Plugins
+4. After building, copy the Plugins Folder (It should have a folder named "Eel" within) to any Unreal project folder to add the plugin to that project.
 
 

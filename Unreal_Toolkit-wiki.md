@@ -1,9 +1,9 @@
-## Installation instructions
+### Installation instructions
 * Clone, download and compile in the following order these BHoM repositories: BHoM, BHoM_Engine, BHoM_Adapter, BHoM_UI, CSV_Toolkit, Rhinoceros_Toolkit, Grasshopper_Toolkit.
 * Install Unreal Engine v.4.19.2 via the Epic Games Launcher.
 * Compile the repositories in this order: Unreal_Toolkit, Grasshopper and Rhino toolkits, in this order.
 
-## Grasshopper-Unreal connection example
+### Grasshopper-Unreal connection example
 
 * Open the sample Grasshopper file and set up the Grasshopper definition:
       - Change the `Filepath` panel content to point to the downloaded folder
@@ -18,7 +18,7 @@
      - Under `Details` --> `Default`, click Refresh.
 
 
-## Additional instructions
+### Additional instructions
 * [Setting up Unreal Engine](https://github.com/BuroHappoldEngineering/Unreal_Toolkit/wiki/unreal-engine)
 * [Setting up a custom Unreal project](https://github.com/BuroHappoldEngineering/Unreal_Toolkit/wiki/Custom-Unreal-Project)
 * [Illustration of the currently supported workflow](https://github.com/BuroHappoldEngineering/Unreal_Toolkit/wiki/Current-supported-workflow)

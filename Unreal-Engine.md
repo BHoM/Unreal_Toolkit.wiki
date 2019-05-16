@@ -3,7 +3,7 @@ Remember that you will need admin rights to perform these steps. Recommended to 
 1. [Download](https://www.unrealengine.com/) and install the Epic Games Launcher.
 
 
-2. Sign in to the launcher and install Unreal Engine.
+2. Sign in to the launcher. Click on "Library", then click on the + button (Add Engine Version) and install Unreal Engine v.4.19.2.
 
    ![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Unreal%20Wiki/Install%20Unreal.PNG)
 

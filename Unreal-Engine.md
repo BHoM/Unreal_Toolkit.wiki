@@ -5,7 +5,7 @@ Remember that you will need admin rights to perform these steps. Recommended to 
 
 2. Sign in to the launcher. Click on "Library", then click on the + button (Add Engine Version) and install Unreal Engine v.4.19.2.
 
-   ![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/Unreal%20Wiki/Install%20Unreal.PNG)
+   ![](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/engineversion.png)
 
 
 3. Open the .uProject file in the Unreal_Plugin folder (This is the plugin project, which will build the plugin. Plugin must be built in Unreal, not VS.)
